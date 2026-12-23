@@ -366,6 +366,15 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
+## 📄 Publications
+
+This work has been published at **IEEE ECCE 2025**:
+
+- **IEEE DOI:** [10.1109/ECCE64574.2025.11013853](https://doi.org/10.1109/ECCE64574.2025.11013853)
+- **Read this paper here:** [Development of Underwater Vehicle for Survey Search and Rescue](https://www.researchgate.net/publication/392214895_Development_of_Underwater_Vehicle_for_Survey_Search_and_Rescue)
+
+---
+
 ## 🙏 Acknowledgments
 
 - [Ultralytics](https://github.com/ultralytics/ultralytics) for YOLOv8
@@ -382,12 +391,6 @@ Contributions are welcome! Please follow these steps:
 **Md. Golam Mahmud** - [GitHub](https://github.com/1000yearsoldguy) | [LinkedIn](https://linkedin.com/in/gmnafiz)
 
 Project Link: [https://github.com/1000yearsoldguy/Underwater-Object-Detection](https://github.com/1000yearsoldguy/Underwater-Object-Detection)
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
